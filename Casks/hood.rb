@@ -1,7 +1,7 @@
 # 초안: 다음 릴리스의 CI가 version·sha256을 채운다. 그 전에는 설치되지 않는다.
 cask "hood" do
-  version "1.0.1"
-  sha256 "c5db97854038a7092fd94dbf94275d9da582313fa6a4f28d27334696c14ec5ef"
+  version "1.1.0"
+  sha256 "14c20f19c25757634b8ae2f27972dbe0b581f2c985355fe272c2cb12d1de74a8"
 
   url "https://github.com/M-Moong/hood/releases/download/v#{version}/Hood_macOS.dmg"
   name "Hood"
